@@ -1,0 +1,17 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "assets/Cedarville Cursive.ttf",
+      "sha1": "7ef9e90cc18213b8779a16bc3fb84f1a6e610331"
+    },
+    {
+      "path": "assets/Images/nasa_logo.png",
+      "sha1": "604ce162aaac14efa8c648c90780c2f10bf9d8de"
+    },
+    {
+      "path": "assets/Turret Road.ttf",
+      "sha1": "ec1cba3265559ce30cc344f2a7580bc3e770bc63"
+    }
+  ]
+}

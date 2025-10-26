@@ -7,10 +7,13 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0086958CCE1A4A17A1B88D31 /* Cedarville Cursive.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 33F191CFA4D24FCB946FD08F /* Cedarville Cursive.ttf */; };
 		0C80B921A6F3F58F76C31292 /* libPods-nasaproject.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 5DCACB8F33CDC322A6C60F78 /* libPods-nasaproject.a */; };
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		B2A6529F53054934AE211FF0 /* Turret Road.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 20A5345F010443359A72F4B7 /* Turret Road.ttf */; };
+		E91097667002439D86897B12 /* nasa_logo.png in Resources */ = {isa = PBXBuildFile; fileRef = B2F9949CA44741DAA9D6026C /* nasa_logo.png */; };
 		F9523152E91C1F0C52238C79 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
 /* End PBXBuildFile section */
 
@@ -19,11 +22,14 @@
 		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = nasaproject/Images.xcassets; sourceTree = "<group>"; };
 		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = nasaproject/Info.plist; sourceTree = "<group>"; };
 		13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = PrivacyInfo.xcprivacy; path = nasaproject/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		20A5345F010443359A72F4B7 /* Turret Road.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Turret Road.ttf"; path = "../assets/Turret Road.ttf"; sourceTree = "<group>"; };
+		33F191CFA4D24FCB946FD08F /* Cedarville Cursive.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Cedarville Cursive.ttf"; path = "../assets/Cedarville Cursive.ttf"; sourceTree = "<group>"; };
 		3B4392A12AC88292D35C810B /* Pods-nasaproject.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-nasaproject.debug.xcconfig"; path = "Target Support Files/Pods-nasaproject/Pods-nasaproject.debug.xcconfig"; sourceTree = "<group>"; };
 		5709B34CF0A7D63546082F79 /* Pods-nasaproject.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-nasaproject.release.xcconfig"; path = "Target Support Files/Pods-nasaproject/Pods-nasaproject.release.xcconfig"; sourceTree = "<group>"; };
 		5DCACB8F33CDC322A6C60F78 /* libPods-nasaproject.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-nasaproject.a"; sourceTree = BUILT_PRODUCTS_DIR; };
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = nasaproject/AppDelegate.swift; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = nasaproject/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		B2F9949CA44741DAA9D6026C /* nasa_logo.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = nasa_logo.png; path = ../assets/Images/nasa_logo.png; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
@@ -60,6 +66,17 @@
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
+		38F15D2371E942C79448B7D6 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				B2F9949CA44741DAA9D6026C /* nasa_logo.png */,
+				33F191CFA4D24FCB946FD08F /* Cedarville Cursive.ttf */,
+				20A5345F010443359A72F4B7 /* Turret Road.ttf */,
+			);
+			name = Resources;
+			path = "";
+			sourceTree = "<group>";
+		};
 		832341AE1AAA6A7D00B99B32 /* Libraries */ = {
 			isa = PBXGroup;
 			children = (
@@ -75,6 +92,7 @@
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				38F15D2371E942C79448B7D6 /* Resources */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -161,6 +179,9 @@
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
 				F9523152E91C1F0C52238C79 /* PrivacyInfo.xcprivacy in Resources */,
+				E91097667002439D86897B12 /* nasa_logo.png in Resources */,
+				0086958CCE1A4A17A1B88D31 /* Cedarville Cursive.ttf in Resources */,
+				B2A6529F53054934AE211FF0 /* Turret Road.ttf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
